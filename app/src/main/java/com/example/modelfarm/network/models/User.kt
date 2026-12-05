@@ -58,6 +58,12 @@ data class User(
     val deletedAt: String?
 )
 
+/** 管理员用户列表中的用户及角色，与 /admin/users 响应对应。 */
+data class UserWithRole(
+    val user: User,
+    val role: String
+)
+
 /**
  * 用户信息更新请求模型
  */
