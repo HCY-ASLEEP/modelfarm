@@ -78,7 +78,7 @@ public class EnvironmentMonitoringEnhancedActivity extends AppCompatActivity {
         btnToday = findViewById(R.id.btn_today);
         btnWeek = findViewById(R.id.btn_week);
         btnMonth = findViewById(R.id.btn_month);
-        history_data = (View) findViewById(R.id.history_data).getParent();
+        history_data = findViewById(R.id.history_data);
 
         history_data.setVisibility(INVISIBLE);
     }
